@@ -1,0 +1,13 @@
+Flask
+python-dotenv
+PyMySQL
+Pillow
+requests
+astral
+pytz
+numpy
+pandas
+scikit-learn
+optuna
+joblib
+matplotlib

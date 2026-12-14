@@ -6,6 +6,8 @@
 
 [과정 노션](https://app.notion.com/p/348901a9dc9d800c9cd3d5c4e7d944f9) / [실습 원본](https://drive.google.com/drive/folders/1Cyina4qhEwxEWb9W7oNWj95klGsvUmuI) / [프로젝트 자료](https://drive.google.com/drive/folders/1nX9LUkwKU0xiRidV8NtCJrFkodHqrPGB)
 
+[실습 파일 색인](courses/README.md) / [웹 서비스](projects/01-web/) / [배터리 모델](projects/02-battery/) / [SPEAR 데이터 처리](projects/03-spear/)
+
 ## 목차
 
 1. [팀 프로젝트](#팀-프로젝트)
@@ -99,3 +101,4 @@ Route B는 99.26 m 더 길었지만 평균 추종 오차는 0.13 m 작았다. �
 - [수업 실습](https://github.com/hanjeahyun22/Hyundai_Rotem_Boodcamp), [SQL](https://github.com/hanjeahyun22/mariaDB_SQL), [시뮬레이션](https://github.com/hanjeahyun22/TankSimulation)의 기존 커밋 이력은 각 저장소에 유지한다.
 - 수업 실습은 단원별로 실행한다. 웹 실습에는 별도 MariaDB와 API 환경 변수가 필요하며 학습 노트북은 데이터 경로와 GPU 환경을 먼저 확인한다.
 - Drive와 Notion 자료는 기존 공유 권한이 있는 계정으로 열 수 있다. 계정 정보, API 키, 사용자 업로드와 DB 덤프는 통합 대상에서 제외했다.
+

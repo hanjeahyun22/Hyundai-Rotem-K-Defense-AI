@@ -1,0 +1,13 @@
+.env
+.env.*
+!.env.example
+__pycache__/
+*.pyc
+.venv/
+static/uploads/
+*.db
+*_dump.sql
+build/
+install/
+log/
+.ipynb_checkpoints/
